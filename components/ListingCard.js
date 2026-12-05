@@ -7,7 +7,7 @@ export function Price({ l, t, lang }) {
     return (
       <div className="locked">
         <LockIcon />
-        <span>{t.lockPrice}</span>
+        <span>{l.status === 'members' ? t.membersNote : t.lockPrice}</span>
       </div>
     );
   }
